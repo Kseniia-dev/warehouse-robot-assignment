@@ -1,4 +1,4 @@
-# warehouse-robot-assignment
+# Warehouse-robot-assignment
 
 Тестовое задание по теме внедрения робота-сортировщика на складе e-commerce компании.
 
@@ -28,7 +28,7 @@
 
 ### 1. Analysis and project approach
 
-Файл [docs/assignment-answer.md](/C:/Users/Adm/OneDrive/文档/Playground/docs/assignment-answer.md) содержит:
+Файл docs/assignment-answer.md
 
 - описание процесса `WMS -> API -> robot -> API -> WMS`;
 - сущности и статусы;
@@ -40,7 +40,7 @@
 
 ### 2. Python monitoring script
 
-Файл [src/robot_tasks_monitor.py](/C:/Users/Adm/OneDrive/文档/Playground/src/robot_tasks_monitor.py) демонстрирует:
+Файл src/robot_tasks_monitor.py демонстрирует:
 
 - получение списка задач через API-клиент;
 - поиск "зависших" задач;
@@ -50,7 +50,7 @@
 
 ### 3. SQL query
 
-Файл [sql/find_stale_tasks.sql](/C:/Users/Adm/OneDrive/文档/Playground/sql/find_stale_tasks.sql) содержит SQL-запрос для поиска задач в статусе `IN_PROGRESS`, не обновлявшихся более 10 минут.
+Файл sql/find_stale_tasks.sql содержит SQL-запрос для поиска задач в статусе `IN_PROGRESS`, не обновлявшихся более 10 минут.
 
 ## How To Run
 
@@ -67,10 +67,3 @@ python .\src\robot_tasks_monitor.py
 Stale tasks:
 - id=102, status=IN_PROGRESS, updated_at=2026-04-01T20:20:57.951392+00:00
 - id=105, status=IN_PROGRESS, updated_at=2026-04-01T20:11:57.951392+00:00
-```
-
-## Notes
-
-- В качестве API используется моковый клиент, чтобы решение можно было показать без внешних зависимостей.
-- При необходимости проект легко расширяется до реального HTTP-клиента через `requests`.
-- Название репозитория для GitHub я бы рекомендовал оставить: `warehouse-robot-integration-test`.
